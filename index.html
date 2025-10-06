@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Descubra seu Humor</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Orbitron:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Descubra Seu Humor 😄</h1>
+      <p>Responda algumas perguntas e descubra como você está se sentindo hoje!</p>
+    </header>
+
+    <main id="quiz-container">
+      <div id="status">
+        <span id="current">1</span> / <span id="total">10</span>
+      </div>
+      <h2 id="question">Pergunta</h2>
+      <div id="answer-buttons" class="btn-grid"></div>
+      <button id="next-btn" class="next-btn hide">Próxima</button>
+    </main>
+
+    <div id="start-screen">
+      <button id="start-btn" class="start-btn">COMEÇAR</button>
+    </div>
+
+    <div id="result-container" class="hide">
+      <h2>Seu Humor</h2>
+      <p id="score"></p>
+      <button id="restart-btn" class="restart-btn">Tentar Novamente</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>Feito por Guilherme ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

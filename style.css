@@ -1,0 +1,97 @@
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f6d365, #fda085);
+  transition: background 0.5s ease;
+}
+
+.container {
+  width: 90%;
+  max-width: 600px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  text-align: center;
+  animation: fadeIn 1s ease;
+}
+
+header h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.btn-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.start-btn, .next-btn, .restart-btn {
+  background: #4CAF50;
+  color: white;
+}
+
+.hide {
+  display: none;
+}
+
+#status {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+footer {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* Cores de humor */
+body.mood-happy {
+  background: linear-gradient(135deg, #fce38a, #f38181);
+}
+body.mood-calm {
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+}
+body.mood-tired {
+  background: linear-gradient(135deg, #cfd9df, #e2ebf0);
+}
+
+body.mood-sad {
+  background: linear-gradient(135deg, #bdc3c7, #2c3e50);
+}
